@@ -16,6 +16,15 @@ export default function Home() {
 
   return (
     <div className="app">
+      <Head>
+        <script type="text/javascript" src="https://cdn.weglot.com/weglot.min.js"></script>
+        <script dangerouslySetInnerHTML={{ __html: `
+            Weglot.initialize({
+                api_key: 'wg_f6093f33d4761764e2c22a6ed75d68903'
+            });
+          ` }}>
+        </script>
+      </Head>
       <Sidebar menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
 
       <main className="main" class="js-proxy-blur">
